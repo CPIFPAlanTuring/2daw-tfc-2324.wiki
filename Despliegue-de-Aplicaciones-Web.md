@@ -3,7 +3,7 @@
 El alumnado deberá tener en cuenta los siguientes apartados: 
 
 * Despliegue en AWS.
-  1. Se deberá realizar en **EC2**, **EKS** o **ECS**.
+  1. Se deberá realizar en al menos una instancia **EC2**, **EKS** o **ECS**.
   2. **No se puede** utilizar Beanstalk.
 
 * Se deberá configurar **un único servidor web o de aplicaciones** con todo los recursos integrados (lenguaje de programación, BBDD, servidor web). 
