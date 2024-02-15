@@ -1,5 +1,3 @@
-# Diseño de Interfaces
-
 ## Requisitos mínimos
 Los criterios mínimos para el proyecto final de ciclo para el módulo **Diseño de Interfaces** contempla la realización de una _**landing page**_ como presentación del proyecto o descripción de la aplicación con los siguientes requisitos:
 
