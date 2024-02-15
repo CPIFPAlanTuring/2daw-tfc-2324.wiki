@@ -1,5 +1,3 @@
-# Despliegue de Aplicaciones Web
-
 El alumnado deberá tener en cuenta los siguientes apartados: 
 
 * Despliegue en AWS.
