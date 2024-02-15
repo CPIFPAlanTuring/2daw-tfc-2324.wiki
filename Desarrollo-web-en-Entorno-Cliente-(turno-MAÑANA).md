@@ -1,4 +1,3 @@
-# Desarrollo web en Entorno Cliente
 **Docente: José J. García Mayorga**
 
 ## Visto en clase
