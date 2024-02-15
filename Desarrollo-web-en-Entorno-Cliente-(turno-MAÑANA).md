@@ -1,3 +1,6 @@
+# Desarrollo web en Entorno Cliente
+**Docente: José J. García Mayorga**
+
 ## Visto en clase
 * Separación del código .js de .html (**defer**)
 * Tratamiento de **eventos**
