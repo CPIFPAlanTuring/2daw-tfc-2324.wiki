@@ -1,5 +1,3 @@
-# Desarrollo web en Entorno Cliente
-
 ## Visto en clase
 * Separación del código .js de .html (**defer**)
 * Tratamiento de **eventos**
