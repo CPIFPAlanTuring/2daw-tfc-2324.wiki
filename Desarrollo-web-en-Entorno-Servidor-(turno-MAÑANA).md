@@ -1,5 +1,3 @@
-# Desarrollo web en Entorno Servidor
-
 ## Requisitos Básicos
 * La implementación del proyecto deberá basarse **obligatoriamente** en el patrón **MVC** (Modelo-Vista-Controlador).
 * Estará constituida básicamente por tres secciones totalmente diferenciadas: una **vista genérica** para cualquier visitante, otra para **usuarios registrados** y la de **administración**.
