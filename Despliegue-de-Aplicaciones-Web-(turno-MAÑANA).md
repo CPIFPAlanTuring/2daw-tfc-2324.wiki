@@ -2,6 +2,8 @@
 
 El alumnado deberá tener en cuenta los siguientes apartados: 
 
+## Requisitos Mínimos
+
 * El despliegue se debe realizar de manera obligatoria en AWS.
   1. Se deberá realizar en al menos una instancia **EC2**, **EKS** o **ECS**.
   2. **No se puede** utilizar Beanstalk.
