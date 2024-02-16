@@ -12,6 +12,7 @@ El alumnado deberá tener en cuenta los siguientes apartados a la hora de realiz
   1. Debe tener una **IP elástica asignada** y ser accesible mediante **SSH**. 
   2. Deberá funcionar en **HTTPS**.
 
+Para alcanzar una calificación superior en el módulo de Despliegue de Aplicaciones Web se deben implementar alguno de los requisitos adicionales.
 ## Requisitos adicionales
 * Adicionalmente se podrá hacer uso de:
   1. Se puede usar **RDS** para alojar el Servidor de Base de Datos
