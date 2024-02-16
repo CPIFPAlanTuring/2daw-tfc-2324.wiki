@@ -38,16 +38,3 @@ El equipo docente indicará fecha y hora de realización del _checkpoint_, momen
   * URL a un vídeo explicativo, de **no más de 5 minutos**, donde se comente qué características de la aplicación se han desarrollado hasta la fecha, y qué queda por completar. El vídeo podrá estar subido subido a cualquier plataforma de difusión de contenidos como Youtube, Vimeo, etc.
 
 El profesorado revisará los progresos realizados y podrá abrir incidencias en el repositorio que deberán ser completadas por los alumnos antes de continuar con su proyecto.
-
-# Requisitos Específicos por Módulos
-## Turno de Mañana
-* [Desarrollo Web en Entorno Cliente](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Cliente-(turno-MAÑANA))
-* [Desarrollo Web en Entorno Servidor](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Servidor-(turno-MAÑANA))
-* [Despliegue de Aplicaciones Web](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Despliegue-de-Aplicaciones-Web-(turno-MAÑANA))
-* [Diseño de Interfaces](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Diseño-de-Interfaces-(turno-MAÑANA))
-
-## Turno de Tarde
-* [Desarrollo Web en Entorno Cliente](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Cliente-(turno-TARDE))
-* [Desarrollo Web en Entorno Servidor](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Servidor-(turno-TARDE))
-* [Despliegue de Aplicaciones Web](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Despliegue-de-Aplicaciones-Web-(turno-TARDE))
-* [Diseño de Interfaces](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Diseño-de-Interfaces-(turno-TARDE))
