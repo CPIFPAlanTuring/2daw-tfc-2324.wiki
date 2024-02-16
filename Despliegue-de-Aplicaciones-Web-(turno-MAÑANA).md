@@ -6,11 +6,11 @@ El alumnado deberá tener en cuenta los siguientes apartados a la hora de realiz
 
 * El despliegue se debe realizar de manera obligatoria en AWS.
   1. Se deberá realizar en al menos una instancia **EC2**. Alternativamente el alumno puede decidir usar **EKS** o **ECS**.
-  2. **No se puede** utilizar Beanstalk.
+  2. **No se puede** utilizar AWS Beanstalk o cualquier otro servicio administrado de AWS.
 
 * Al menos se debe tener **un servidor web y/o de aplicaciones** con todo los recursos integrados (lenguaje de programación, BBDD, servidor web). 
   1. Debe tener una **IP elástica asignada** y ser accesible mediante **SSH**. 
-  2. Deberá Además debe funcionar en **HTTPS**.
+  2. Deberá funcionar en **HTTPS**.
 
 ## Requisitos adicionales
 * Adicionalmente se podrá hacer uso de:
@@ -19,5 +19,6 @@ El alumnado deberá tener en cuenta los siguientes apartados a la hora de realiz
   3. Se puede implementar balanceadores de carga de aplicación
   4. Se puede usar AWS CloudFront
   5. Se puede usar AWS CloudFormation para especificar su infraestructura.
-  6. Se puede usar GitHub Actions para implmentar un flujo de despliegue continuo
+  6. Se puede usar GitHub Actions para implementar un flujo de despliegue continuo
   7. Se puede usar AWS CodeDeploy
+  8. Se puede instalar un servidor FTP asegurado mediante FTPS o SFTP
