@@ -1,3 +1,4 @@
+# TURNO DE MAÑANA
 **Docente: Antonio J. Sánchez**
 
 ## Requisitos Básicos
@@ -25,3 +26,9 @@ Si se desea utilizar otras tecnologías del lado del servidor, deberán indicars
 
 ### Persistencia de datos
 Se utilizarán preferentemente los motores **MariaDB** o **MySQL**. Sea como sea, la base de datos deberá ser consistente y deberá contar con más de 3 tablas. El esquema E/R deberá estar presente en el repositorio desde la entrega del anteproyecto.
+
+***
+
+# TURNO DE TARDE
+**Docente: Alicia Vega Moreno**
+
