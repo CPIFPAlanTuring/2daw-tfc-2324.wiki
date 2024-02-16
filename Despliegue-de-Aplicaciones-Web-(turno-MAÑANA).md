@@ -1,19 +1,23 @@
 **Docente: David Hormigo**
 
-El alumnado deberá tener en cuenta los siguientes apartados: 
+El alumnado deberá tener en cuenta los siguientes apartados a la hora de realizar el proyecto:
 
 ## Requisitos Mínimos
 
 * El despliegue se debe realizar de manera obligatoria en AWS.
-  1. Se deberá realizar en al menos una instancia **EC2**, **EKS** o **ECS**.
+  1. Se deberá realizar en al menos una instancia **EC2**. Alternativamente el alumno puede decidir usar **EKS** o **ECS**.
   2. **No se puede** utilizar Beanstalk.
 
-* Se deberá configurar **un único servidor web o de aplicaciones** con todo los recursos integrados (lenguaje de programación, BBDD, servidor web). 
+* Al menos se debe tener **un servidor web y/o de aplicaciones** con todo los recursos integrados (lenguaje de programación, BBDD, servidor web). 
   1. Debe tener una **IP elástica asignada** y ser accesible mediante **SSH**. 
   2. Deberá Además debe funcionar en **HTTPS**.
 
+## Requisitos adicionales
 * Adicionalmente se podrá hacer uso de:
-  1. **RDS**.
-  2. Servidor de base de datos dedicado.
-  3. Balanceadores de carga.
-  4. CDN y/o despliegue mediante uso de Github actions/Jenkins.
+  1. Se puede usar **RDS** para alojar el Servidor de Base de Datos
+  2. Se puede alojar la base de datos en un servidor EC2 dedicado o una instancia con un SGBD en Docker.
+  3. Se puede implementar balanceadores de carga de aplicación
+  4. Se puede usar AWS CloudFront
+  5. Se puede usar AWS CloudFormation para especificar su infraestructura.
+  6. Se puede usar GitHub Actions para implmentar un flujo de despliegue continuo
+  7. Se puede usar AWS CodeDeploy
