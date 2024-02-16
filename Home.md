@@ -45,7 +45,7 @@ El profesorado revisará los progresos realizados y podrá abrir incidencias en 
 * [Despliegue de Aplicaciones Web](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Despliegue-de-Aplicaciones-Web-(turno-MAÑANA))
 * [Diseño de Interfaces](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Diseño-de-Interfaces-(turno-MAÑANA))
 
-## Turno de Mañana
+## Turno de Tarde
 * [Desarrollo Web en Entorno Cliente](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Cliente-(turno-TARDE))
 * [Desarrollo Web en Entorno Servidor](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Desarrollo-web-en-Entorno-Servidor-(turno-TARDE))
 * [Despliegue de Aplicaciones Web](https://github.com/CPIFPAlanTuring/2daw-tfc-2324/wiki/Despliegue-de-Aplicaciones-Web-(turno-TARDE))
