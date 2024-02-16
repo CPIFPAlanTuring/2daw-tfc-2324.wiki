@@ -1,3 +1,4 @@
+# TURNO DE MAÑANA
 **Docente: Moisés Martínez**
 
 ## Requisitos mínimos
@@ -27,3 +28,8 @@ Crear un prototipo en **Figma** con las siguientes características:
 
 ### Imagen Vectorial
 Utilizar un software tipo inkscape para crear el logo vectorial al cual se le podrá aplicar alguna animación con Snap.svg o anime.js para cubrir el punto anterior.
+
+***
+
+# TURNO DE TARDE
+**Docente: Rocío López**
