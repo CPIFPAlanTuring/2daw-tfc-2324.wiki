@@ -1,3 +1,4 @@
+# TURNO DE MAÑANA
 **Docente: José J. García Mayorga**
 
 ## Visto en clase
@@ -35,3 +36,8 @@ Algo que el alumnado puede explorar **por sí mismo**.
 * **Documentación** interna y externa (no más de dos folios)
 
 Si el alumnado considera cualquier otra funcionalidad adicional y esta es implementada satisfactoriamente, se considerará positivamente.
+
+
+***
+
+# TURNO DE TARDE
