@@ -17,7 +17,8 @@
 * Despliegue (CI/CD) GitHub + Netlify
 
 ## Requerimientos mínimos para el proyecto
-* Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos mínimos y alguno/s de los requisitos opcionales mencionados.
+Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos mínimos y alguno/s de los requisitos opcionales mencionados.
+
 **Mínimos**
 * Estructuración del código: No mezclar código y separar funcionalidades del código.
 * Cualquier objeto .html, creado en tiempo de ejecución deberá estar integrado en el **DOM**.
