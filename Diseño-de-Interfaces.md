@@ -75,7 +75,8 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 ## Maquetación CSS3 y HTML5 
 * Código legible, reusable, bien estructurado y con una adecuada documentación interna del código.
 * El CSS ha de estar organizado en diferente ficheros para una buena legibilidad (patrón 7-1)
-* Uso de lo visto en clase: selectores de clase, pseudoclases, pseudoelementos, diferentes flujos de posicionamiento, gradientes, sombras, animaciones, layouts, iconos SVG, ..
+* CSS3: uso de selectores de clase, pseudoclases, pseudoelementos, diferentes flujos de posicionamiento, gradientes, sombras, animaciones, layouts, ...
+* Uso adecuado de íconos SVG
 * Uso de Animaciones (transition, keyframes)
 * Diseño responsive (unidades relativas, max-width, media querys, flexbox, grid)
 * Uso de SASS 
