@@ -33,3 +33,42 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 
 # TURNO DE TARDE
 **Docente: Rocío López**
+## Prototipado Figma con las siguientes características:
+Se han de diseñar dos prototipos figma una para mobile y otra desktop, los cuales han de tener mínimo 3 páginas cada uno.
+
+* Principios de diseño:
+  * Ha de seguir los principios de diseño (distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
+* Color
+  * Paletas de colores a definir:
+    * Paleta para los colores neutros/ grises para dar jerarquía al texto
+    * Paleta para el color primario
+    * Paleta para el color secundario (si es que vas a poner un segundo color, es optativo)
+    * Color acento (CTA)
+  * Para definir esos colores has de basarte en: 
+    * Psicología del color (qué emoción transmitirá)
+    * regla 60-30-1
+    * estrategia usada (monocromática/análoga/complementaria/triada/tetrádica)
+* Tipografía
+    * Puedes usar una fuente o varias, en caso de usar varias han de ser compatibles (pairing)
+* Uso de patrones conocidos para:
+    * Hero, blank states, navegación (breadcrumbs, hamburger menu, ..), buscador, review, ...
+
+* Figma
+  * Atomic design:
+    * Página Figma donde se especificará: Tipografía, colores, iconos, imágenes, ilustraciones, grillas y espaciados usados
+    * Página de Figma con los componentes maestros. 
+  * Declaración de estilos en Figma (para tener guardada la tipografía, colores, grilla,..)
+  * Para el espaciado y los diferentes font-size, usar un sistema / regla de valores definidos que garanticen la consistencia del mismo. 
+  * Uso de maestros/instancias
+  * Uso variantes para los estados de los botones
+  * Uso de interacción (navegación entre páginas, validación de formularios, desplegables, modales, scroll horizontal, ...)
+  * El prototipo ha de ser responsive (haciendo uso de autolayout, constraints)
+  * Haciendo uso de algún plugin de figma se ha de testar que el contraste entre fondo y frente es correcto en términos de accesibilidad.
+
+ 
+## Maquetación en CSS3 de los dos prototipos Figma: (no se permite usar ningún Framewkork)
+  * Código legible, reusable, bien estructurado y 
+CSS3 (selectores de clase, pseudoclases, selectores
+
+
+
