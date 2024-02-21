@@ -43,7 +43,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 
 ## Diseño Figma
 * Principios de diseño:
-  * Ha de seguir los principios de diseño (distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
+  * Ha de seguir los principios de diseño vistos en clase (principio de unidad/proximidad/distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
 * Color
   * Paletas de colores a definir:
     * Paleta para los colores neutros/ grises que se usarán para el texto.
@@ -65,7 +65,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
      * Página Figma donde se especificará: Tipografía, colores, iconos, imágenes, ilustraciones, grillas y espaciados usados
      * Página de Figma con los componentes maestros. 
   * Declaración de estilos en Figma (para tener guardada la tipografía, colores, grilla,..)
-  * Para el espaciado y los diferentes font-size, usar un sistema / regla de valores bien definidos que garanticen la consistencia del mismo. 
+  * Para el espaciado y los diferentes font-size, usar un sistema / regla de valores bien definidos que garanticen la consistencia del prototipo. 
   * Uso de maestros/instancias
   * Uso de variantes para los estados de los botones
   * Uso de interacciones (navegación entre páginas, validación de formularios, desplegables, modales, scroll horizontal, ...)
