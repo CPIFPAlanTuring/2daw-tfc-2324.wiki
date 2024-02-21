@@ -46,7 +46,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
   * Ha de seguir los principios de diseño (distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
 * Color
   * Paletas de colores a definir:
-    * Paleta para los colores neutros/ grises para dar jerarquía al texto
+    * Paleta para los colores neutros/ grises que se usarán para el texto.
     * Paleta para el color primario
     * Paleta para el color secundario (si es que vas a poner un segundo color, es optativo)
     * Color acento (CTA)
