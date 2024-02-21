@@ -84,7 +84,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 * Uso de la metodología BEM
 * Tratamiento de imágenes en términos de calidad y eficiencia.
 * Uso de etiquetas semánticas 
-* Testar vuestro diseño con lighthouse y w3C validation
+* Testar vuestro diseño con lighthouse y w3C validation y desde diferentes dispositivos móviles, no vale solo con testarlo desde el devTools de vuestro navegador, hay que probarlo en diferentes dispositivos móviles, para ello, se ha de desplegar en un hosting gratuito como netlify.
 
 
 
