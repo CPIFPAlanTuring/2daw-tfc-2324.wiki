@@ -47,7 +47,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 * Carga dinámica de datos mediante peticiones asíncronas al servidor.
 * Persistencia de datos
 * Creación en javascript de los componentes vistos en clase (no usar librerías, usar javascript puro):
-     * carrito de la compra
+     * Carrito de la compra
      * Modales
      * Smooth scrolling
      * Tabbed Component
