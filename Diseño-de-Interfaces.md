@@ -40,6 +40,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 * Sitio web basada en el modelo de negocio que vosotros elijáis.
 * Cada versión ha de tener mínimo 3 páginas
 * Han de incluir todos los componentes que veáis necesarios para poder enriquecer vuestro proyecto tanto desde la parte CSS como desde la parte Javascript.
+* No se permite usar ningún Framework para la maquetación en CSS.
 
 ## Diseño Figma
 * Principios de diseño:
