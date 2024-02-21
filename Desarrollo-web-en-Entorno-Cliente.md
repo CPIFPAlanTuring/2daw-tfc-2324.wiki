@@ -39,7 +39,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 
 # TURNO DE TARDE
 
-** Versión en Vanilla Javascript del prototipo Desktop diseñado desde Figma:**
+**# Versión en Vanilla Javascript del prototipo Desktop diseñado desde Figma:**
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Estructuración del código: separación de  HTML y Javascript, y dentro de Javascript, organizar la lógica JS en diferentes ficheros (uno principal y tantos parciales como funcionalidades / componentes tengáis)
 * Javascript: Arrow functions, functions expression, timers, tratamiento de arrays con sus métodos propios, desustruración de arrays y objetos, uso de objetos, tratamiento de errores, ..                                          
@@ -56,7 +56,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
    Lazy Loading Images (API Intersection Observer)
    Slider
 
-** Versión en React del prototipo Mobile diseñado desde Figma:**
+**# Versión en React del prototipo Mobile diseñado desde Figma:**
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Uso de props/friends para hacer más reusable posible los componentes.
 * Uso de hooks para la gestión de eventos y la carga dinámica de datos.
