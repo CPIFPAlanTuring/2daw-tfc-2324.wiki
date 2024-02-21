@@ -42,7 +42,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 ## Requisitos mínimos:
 * Se ha de pasar la maquetación CSS de la versión Desktop a Javascript. Hay que usar javascript puro para la implementación de los componentes de la página, no se puede usar librerías.
 * Se ha de pasar la maquetación CSS de la versión Mobile a React. Se puede usar uso de framework por encima de React.
-A continuación se detalla en profundidad los requisitos de la versión mobile y de la desktop.
+* A continuación se detalla en profundidad los requisitos de la versión mobile y de la desktop.
 
 ## Javascript - versión Desktop:
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
