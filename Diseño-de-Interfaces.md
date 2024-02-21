@@ -58,6 +58,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
     * Puedes usar una fuente o varias, en caso de usar varias han de ser compatibles (pairing)
 * Uso de patrones conocidos para:
     * Hero, blank states, navegación (breadcrumbs, hamburger menu, ..), buscador, review, ...
+    * Layout patterns (Z pattern, F-pattern, row pattern, grid pattern,...)
 
 * Figma
   * Prototipo reusable y bien estructurado.
