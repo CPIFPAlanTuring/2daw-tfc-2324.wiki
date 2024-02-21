@@ -39,7 +39,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 
 # TURNO DE TARDE
 
-**# Versión en Vanilla Javascript del prototipo Desktop diseñado desde Figma:**
+## Versión en Vanilla Javascript del prototipo Desktop diseñado desde Figma:
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Estructuración del código: separación de  HTML y Javascript, y dentro de Javascript, organizar la lógica JS en diferentes ficheros (uno principal y tantos parciales como funcionalidades / componentes tengáis)
 * Javascript: Arrow functions, functions expression, timers, tratamiento de arrays con sus métodos propios, desustruración de arrays y objetos, uso de objetos, tratamiento de errores, ..                                          
@@ -47,16 +47,16 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 * Carga dinámica de datos mediante peticiones asíncronas al servidor.
 * Persistencia de datos
 * Creación en javascript de los componentes vistos en clase (no usar librerías, usar javascript puro):
-   carrito de la compra
-   Modales
-   Smooth scrolling
-   Tabbed Component
-   Menu Fade Animation
-   Sticky navigation
-   Lazy Loading Images (API Intersection Observer)
-   Slider
+     * carrito de la compra
+     * Modales
+     * Smooth scrolling
+     * Tabbed Component
+     * Menu Fade Animation
+     * Sticky navigation
+     * Lazy Loading Images (API Intersection Observer)
+     * Slider
 
-**# Versión en React del prototipo Mobile diseñado desde Figma:**
+## Versión en React del prototipo Mobile diseñado desde Figma:
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Estructuración del código: cada componente en un fichero diferente.
 * Uso de props/friends para hacer más reusable posible los componentes.
