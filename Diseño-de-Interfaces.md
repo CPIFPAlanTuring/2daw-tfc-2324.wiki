@@ -35,7 +35,9 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 **Docente: Rocío López**
 
 ## Requisitos mínimos: 
-## Diseño
+Prototipo Figma para la versión Desktop y mobile de un sitio web basada en el modelo de negocio que vosotros elijáis, cada versión ha de tener mínimo 3 páginas, las cuales han de incluir todos los componentes que veáis necesarios para luego poder enriquecer vuestro proyecto desde la parte javascript.
+
+## Prototipo Figma
 * Principios de diseño:
   * Ha de seguir los principios de diseño (distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
 * Color
@@ -66,9 +68,17 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
   * Haciendo uso de algún plugin de figma se ha de testar que el contraste entre fondo y frente es correcto en términos de accesibilidad.
 
  
-## CS3 (no se permite usar ningún framework)
-  * Código legible, reusable, bien estructurado y 
-CSS3 (selectores de clase, pseudoclases, selectores
+## Maquetación CSS3 y HTML5 
+* Código legible, reusable, bien estructurado y con una adecuada documentación interna del código.
+       * El CSS ha de estar organizado en diferente ficheros para una buena legibilidad (patrón 7-1)
+* Uso de lo visto en clase: selectores de clase, pseudoclases, pseudoelementos, diferentes flujos de posicionamiento, gradientes, sombras, animaciones, layouts, iconos SVG, ..
+* Uso de Animaciones (transition, keyframes)
+* Diseño responsive (unidades relativas, max-width, media querys, flexbox, grid)
+* Uso de SASS 
+* Uso de la metodología BEM
+* Tratamiento de imágenes en términos de calidad y eficiencia.
+* Uso de etiquetas semánticas 
+* Testar vuestro diseño con lighthouse y w3C validation
 
 
 
