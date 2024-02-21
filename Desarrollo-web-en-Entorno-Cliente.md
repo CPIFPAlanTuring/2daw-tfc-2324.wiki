@@ -66,7 +66,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 * Estructuración del código: cada componente en un fichero diferente.
 * Uso de props/friends para hacer más reusable posible los componentes.
 * Uso de hooks para la gestión de eventos y la carga dinámica de datos.
-* Es posible hacer uso de algún framework por encima de React, como Next.js, para implementar los componentes de vuestro prototipo en React.
+
 
 
     
