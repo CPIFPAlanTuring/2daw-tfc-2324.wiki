@@ -37,8 +37,8 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 ## Requisitos mínimos: 
   * 2 Prototipos Figma, uno para la versión mobile y otro para la Desktop, basados en el modelo de negocios que elijáis, cada prototipo, mínimo ha de tener 3 páginas. 
   * Maquetación CSS3 + HTML5 de los 2 prototipos: versión Desktop se ha de hacer con CSS puro, sin framework, versión mobile podéis hacer uso de framework.
-  * Es importante saber por adelantado, que la parte desktop luego se implementará con javascript y  la parte mobile con React. Lo digo a la hora de pensar en el diseño de ambas versiones de cara a los componentes a incluir. Debería tener todos los componentes/átomos que veáis necesarios para luego poder enriquecer vuestro proyecto tanto desde la parte CSS como desde la parte Javascript y React. (como por ejemplo, componente carrusel, acordeón, mobile menu, modales, header sticky, formulario CTA, Tab Component,...)
-* Maquetación CSS3 + HTML5 de los 2 prototipos:
+  * Es importante saber por adelantado, que la parte desktop luego se implementará con javascript y  la parte mobile con React. Lo digo a la hora de pensar en el diseño de ambas versiones de cara a los componentes a incluir. Debería tener todos los componentes/átomos que veáis necesarios para luego poder enriquecer vuestro proyecto tanto desde la parte CSS como desde la parte Javascript y React. (como por ejemplo, diseño de componentes: carrusel, acordeón, mobile menu, modales, header sticky, formulario CTA, Tab Component,...)
+
 
 ## Diseño Figma
 * Principios de diseño:
