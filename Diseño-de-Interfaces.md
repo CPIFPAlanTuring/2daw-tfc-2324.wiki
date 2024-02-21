@@ -72,7 +72,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
   * Haciendo uso de algún plugin de figma se ha de testar que el contraste entre fondo y frente es correcto en términos de accesibilidad.
 
  
-## Maquetación CSS3 y HTML5 
+## Maquetación CSS3 & HTML5 
 * Código legible, reusable, bien estructurado y con una adecuada documentación interna del código.
 * El CSS ha de estar organizado en diferente ficheros para una buena legibilidad (patrón 7-1)
 * CSS3: uso de selectores de clase, pseudoclases, pseudoelementos, diferentes flujos de posicionamiento, gradientes, sombras, animaciones, layouts, ...
