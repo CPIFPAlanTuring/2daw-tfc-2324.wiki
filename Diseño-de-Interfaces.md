@@ -33,9 +33,9 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 
 # TURNO DE TARDE
 **Docente: Rocío López**
-## Prototipado Figma con las siguientes características:
-Se han de diseñar dos prototipos figma una para mobile y otra desktop, los cuales han de tener mínimo 3 páginas cada uno.
 
+## Requisitos mínimos: 
+## Diseño
 * Principios de diseño:
   * Ha de seguir los principios de diseño (distribución de elementos, tamaño, color, espacio negativo,contraste, ..)
 * Color
@@ -66,7 +66,7 @@ Se han de diseñar dos prototipos figma una para mobile y otra desktop, los cual
   * Haciendo uso de algún plugin de figma se ha de testar que el contraste entre fondo y frente es correcto en términos de accesibilidad.
 
  
-## Maquetación en CSS3 de los dos prototipos Figma: (no se permite usar ningún Framewkork)
+## CS3 (no se permite usar ningún framework)
   * Código legible, reusable, bien estructurado y 
 CSS3 (selectores de clase, pseudoclases, selectores
 
