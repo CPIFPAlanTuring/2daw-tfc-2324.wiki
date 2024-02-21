@@ -67,7 +67,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
   * Declaración de estilos en Figma (para tener guardada la tipografía, colores, grilla,..)
   * Para el espaciado y los diferentes font-size, usar un sistema / regla de valores bien definidos que garanticen la consistencia del prototipo. 
   * Uso de maestros/instancias
-  * Uso de variantes para los estados de los botones
+  * Uso de variantes (por ejemplo para los estados de los botones)
   * Uso de interacciones (navegación entre páginas, validación de formularios, desplegables, modales, scroll horizontal, ...)
   * El prototipo ha de ser responsive (haciendo uso de autolayout, constraints)
   * Haciendo uso de algún plugin de figma se ha de testar que el contraste entre fondo y frente es correcto en términos de accesibilidad.
