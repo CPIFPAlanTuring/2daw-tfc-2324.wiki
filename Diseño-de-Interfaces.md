@@ -35,7 +35,11 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 **Docente: Rocío López**
 
 ## Requisitos mínimos: 
-Prototipo Figma con su correspondiente maquetación CSS3 + HTML5 tanto para la versión Desktop y como para la mobile de un sitio web basada en el modelo de negocio que vosotros elijáis, cada versión ha de tener mínimo 3 páginas, las cuales han de incluir todos los componentes que veáis necesarios para poder enriquecer vuestro proyecto tanto desde CSS como desde Javascript.
+* Prototipo Figma con su correspondiente maquetación en CSS3 + HTML5.
+* Tanto para la versión Desktop y como para la mobile.
+* Sitio web basada en el modelo de negocio que vosotros elijáis.
+* Cada versión ha de tener mínimo 3 páginas
+* Han de incluir todos los componentes que veáis necesarios para poder enriquecer vuestro proyecto tanto desde la parte CSS como desde la parte Javascript.
 
 ## Diseño Figma
 * Principios de diseño:
