@@ -92,9 +92,6 @@ Implementar medidas de seguridad como protección contra CSRF, manejo adecuado d
 **Testing:**
 Desarrollar pruebas unitarias y de integración para garantizar el buen funcionamiento de la API.
 
-**Despliegue:**
-Especificar el entorno de despliegue (por ejemplo, servidor Apache, Nginx) y configuraciones necesarias.
-
 **Versionado de la API:**
 Considerar un sistema de versionado para la API para futuras actualizaciones sin afectar a los clientes existentes.
 
