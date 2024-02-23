@@ -19,7 +19,7 @@ Opcionalmente:
 ## Requisitos funcionales
 
 ### Autenticación
-Se deberá implementar un adecuado control de usuarios.
+* Se deberá implementar un adecuado control de usuarios.
 
 ### Validación de datos
 * Se deberá realizar validaciones de los datos proporcionados por los usuarios a través de formularios, para lo cual deberán utilizarse las reglas proporcionadas por Laravel y crearse aquellas nuevas reglas que sean necesarias. 
@@ -31,7 +31,7 @@ Se deberá implementar un adecuado control de usuarios.
 * El esquema E/R deberá estar presente en el repositorio desde la entrega del anteproyecto.
 
 ### Protección de rutas
-Se deberá gestionar de forma correcta los accesos a zonas privadas a través de _middlewares_ y las herramientas que Laravel ofrece para ello. Se podrán crear _middlewares_ adicionales en caso de que sea necesario.
+* Se deberá gestionar de forma correcta los accesos a zonas privadas a través de _middlewares_ y las herramientas que Laravel ofrece para ello. Se podrán crear _middlewares_ adicionales en caso de que sea necesario.
 
 ### Agrupación y nombrado de rutas
 * Se deberán nombrar aquellas rutas que lo necesiten.
@@ -42,13 +42,13 @@ Se deberá gestionar de forma correcta los accesos a zonas privadas a través de
 * Se deberán utilizar los mecanismos de paginación proporcionados Laravel.
 
 ### Internacionalización
-La aplicación deberá internacionalizarse convenientemente utilizando, el amenos, dos idiomas: español e inglés. 
+* La aplicación deberá internacionalizarse convenientemente utilizando, el amenos, dos idiomas: español e inglés. 
 
 ### Almacenamiento
-Se utilizará el sistema de almacenamiento de Laravel para almacenar y gestionar convenientemente imágenes, documentos, audio y demás archivos de usuario que precise la aplicación, empleando el disco público definido por defecto en Laravel y creando uno más para fotos de perfil, documentos privados o cualquier otro tipo de información privada que pueda ser relevante para el usuario.
+* Se utilizará el sistema de almacenamiento de Laravel para almacenar y gestionar convenientemente imágenes, documentos, audio y demás archivos de usuario que precise la aplicación, empleando el disco público definido por defecto en Laravel y creando uno más para fotos de perfil, documentos privados o cualquier otro tipo de información privada que pueda ser relevante para el usuario.
 
 ### API REST
-* Se desarrollará una API REST que dará servicio al front de la parte de usuario, que se desarrollará según las especificaciones del módulo de Desarrollo Web en Entorno Cliente. 
+* Se desarrollará una API REST que dará servicio al _front_ de la parte de **usuario**, que se desarrollará según las especificaciones del módulo de Desarrollo Web en Entorno Cliente. 
 * Se utilizará **Laravel Sanctum** para autenticación y registro de usuarios.
 * Se deberá generar una documentación completa para la API utilizando herramientas como **Swagger** o **Laravel API Documentation**, definiendo de forma concisa los _endpoints_ de la API y sus operaciones asociadas, como por ejemplo:
 
