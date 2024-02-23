@@ -63,7 +63,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
 
 * Figma
   * Prototipo reusable, consistente y bien estructurado.
-  *  Atomic design para dotar de un alto grado de reusabilidad a vuestro prototipo:
+  *  Atomic design para dotar de un alto grado de reusabilidad y consistencia a vuestro prototipo:
      * Página Figma donde se especificará: Tipografía, colores, iconos, imágenes, ilustraciones, grillas y espaciados usados
      * Página de Figma con los componentes maestros. 
   * Declaración de estilos en Figma (para tener guardada la tipografía, colores, grilla,..)
