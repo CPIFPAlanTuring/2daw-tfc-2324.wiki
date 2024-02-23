@@ -2,30 +2,64 @@
 **Docente: Antonio J. Sánchez**
 
 ## Requisitos Básicos
-* La implementación del proyecto deberá basarse **obligatoriamente** en el patrón **MVC** (Modelo-Vista-Controlador).
-* Estará constituida básicamente por tres secciones totalmente diferenciadas: una **vista genérica** para cualquier visitante, otra para **usuarios registrados** y la de **administración**.
-* Se realizará en todo momento un correcto **control de sesiones**.
-* Se deberá realizar una **API**. Ésta podrá implementar el _back_ de la aplicación o bien realizarse de forma independiente para que proporcione un cierto servicio a los usuarios. 
+Utilizando **Laravel 10**, desarrollar una aplicación web de temática libre que contemple, **como mínimo**, dos perfiles: **usuario** y **administrador**. Además, se desarrollará una API REST que proporcione servicios para interactuar con clientes externos.. 
 
-### **Laravel**
-El proyecto se realizará preferentemente en **Laravel** utilizando **Laravel Breeze** con **Taildwind CSS** y teniendo en cuenta los siguientes aspectos:
+## Tecnologías utilizadas
+* PHP
+* MySQL/MariaDB
+* Laravel 10
+* Laravel Breeze / Laravel Jetstream
+* Blade
+* Laravel Sanctum
 
-  * Con objeto de cumplir los requerimientos del módulo de **Diseño de Interfaces** se utilizará CSS propio y/o SASS conjuntamente con Tailwind CSS.
-  * Para el _front_ podrá utilizarse **opcionalmente** Livewire aunque también podrá hacerse uso de **React**, **Vue** o **Next.js**.
-  * La aplicación deberá **internacionalizarse** convenientemente utilizando, el amenos, dos idiomas: español e inglés.
-  * La base de datos deberá construirse a través de **migraciones** y poblarse utilizando **semilleros** y **factorias**. No se deberá emplear directamente PHPMyAdmin y/o consola.
-  * Deberá emplearse protección de rutas a través de **middlewares**.
-  * Se empleará agrupación de rutas.
-  * Las vistas utilizarán **plantillas**, **herencia** y **componentes dinámicos**.
-  * Deberá realizarse **paginación**.
-  * Se deberá realizar **validaciones** de los datos proporcionados por los usuarios a través de formularios, para lo cual deberán utilizarse las reglas proporcionadas por Laravel y crearse aquellas **nuevas reglas** que sean necesarias.
-  * Se utilizará **Laravel Sanctum** para gestionar la autenticación de usuarios a través de la API.
+Opcionalmente:
+* Livewire / Inertia
+* React / Vue.js / Next.js
 
-### Otras tecnologías de servidor
+## Requisitos funcionales
+
+### Autenticación
+Se deberá implementar un adecuado control de usuarios.
+
+### Validación de datos
+* Se deberá realizar validaciones de los datos proporcionados por los usuarios a través de formularios, para lo cual deberán utilizarse las reglas proporcionadas por Laravel y crearse aquellas nuevas reglas que sean necesarias. 
+* Las vistas mostrarán los mensajes de error convenientemente dependiendo del resultado de la validación de datos.
+
+### Migraciones, semilleros y factorías
+* No se deberá emplear directamente PHPMyAdmin y/o consola.
+* La base de datos deberá construirse a través de migraciones y poblarse utilizando semilleros y factorías.
+* El esquema E/R deberá estar presente en el repositorio desde la entrega del anteproyecto.
+
+### Protección de rutas
+Se deberá gestionar de forma correcta los accesos a zonas privadas a través de _middlewares_ y las herramientas que Laravel ofrece para ello. Se podrán crear _middlewares_ adicionales en caso de que sea necesario.
+
+### Agrupación y nombrado de rutas
+* Se deberán nombrar aquellas rutas que lo necesiten.
+* Se organizarán las rutas en grupos según su funcionalidad y/o nivel de acceso.
+
+### Vistas y plantillas
+* El front del perfil de **administración** deberá realizarse **obligatoriamente** utilizando las herramientas que proporciona Laravel para la creación de vistas: vistas con Blade, herencia, componentes y slots. Opcionalmente, podrán combinarse con tecnologías como Livewire, React, Vue.js o Next.js.
+* Se deberán utilizar los mecanismos de paginación proporcionados Laravel.
+
+### Internacionalización
+La aplicación deberá internacionalizarse convenientemente utilizando, el amenos, dos idiomas: español e inglés. 
+
+### Almacenamiento
+Se utilizará el sistema de almacenamiento de Laravel para almacenar y gestionar convenientemente imágenes, documentos, audio y demás archivos de usuario que precise la aplicación, empleando el disco público definido por defecto en Laravel y creando uno más para fotos de perfil, documentos privados o cualquier otro tipo de información privada que pueda ser relevante para el usuario.
+
+### API REST
+* Se desarrollará una API REST que dará servicio al front de la parte de usuario, que se desarrollará según las especificaciones del módulo de Desarrollo Web en Entorno Cliente. 
+* Se utilizará **Laravel Sanctum** para autenticación y registro de usuarios.
+* Se deberá generar una documentación completa para la API utilizando herramientas como **Swagger** o **Laravel API Documentation**, definiendo de forma concisa los _endpoints_ de la API y sus operaciones asociadas, como por ejemplo:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GET /api/users        : Obtener listado de usuarios.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;POST /api/users       : Crear un nuevo usuario.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GET /api/users/{id}   : Obtener detalles de un usuario específico.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PUT /api/users/{id}   : Actualizar información de un usuario.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DELETE /api/users/{id}: Eliminar un usuario. <br/>
+
+## Otras tecnologías de servidor
 Si se desea utilizar otras tecnologías del lado del servidor, deberán indicarse en el anteproyecto y **justificar su utilización** de forma apropiada. El profesor del módulo de **Desarrollo web en Entorno Servidor** realizará una valoración de la propuesta y decidirá si el proyecto podrá desarrollarse empleando las tecnologías indicada; en otro caso, deberá realizarse utilizando Laravel.
-
-### Persistencia de datos
-Se utilizarán preferentemente los motores **MariaDB** o **MySQL**. Sea como sea, la base de datos deberá ser consistente y deberá contar con más de 3 tablas. El esquema E/R deberá estar presente en el repositorio desde la entrega del anteproyecto.
 
 ***
 
