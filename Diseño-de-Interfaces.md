@@ -53,7 +53,7 @@ Utilizar un software tipo inkscape para crear el logo vectorial al cual se le po
     * Color acento (CTA)
   * Para definir esos colores has de basarte en: 
     * Psicología del color (qué emoción transmitirá)
-    * regla 60-30-1
+    * regla 60-30-10
     * estrategia usada (monocromática/análoga/complementaria/triada/tetrádica)
 * Tipografía
     * Puedes usar una fuente o varias, en caso de usar varias han de ser compatibles (pairing)
