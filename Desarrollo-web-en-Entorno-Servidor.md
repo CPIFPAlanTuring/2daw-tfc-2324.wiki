@@ -41,6 +41,9 @@ Opcionalmente:
 * El front del perfil de **administración** deberá realizarse **obligatoriamente** utilizando las herramientas que proporciona Laravel para la creación de vistas: vistas con Blade, herencia, componentes y slots. Opcionalmente, podrán combinarse con tecnologías como Livewire, React, Vue.js o Next.js.
 * Se deberán utilizar los mecanismos de paginación proporcionados Laravel.
 
+### Extendiendo Laravel
+* En caso necesario, se crearán y utilizaran macros, helpers y directivas que amplíen las funcionalidades del framework y doten de mayor flexibilidad a controladores y vistas.
+
 ### Internacionalización
 * La aplicación deberá internacionalizarse convenientemente utilizando, el amenos, dos idiomas: español e inglés. 
 
