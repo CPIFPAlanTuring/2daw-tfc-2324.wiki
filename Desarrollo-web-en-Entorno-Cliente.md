@@ -40,11 +40,11 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
 # TURNO DE TARDE
 **Docente: Rocío López**
 ## Requisitos mínimos:
-* Se ha de pasar la maquetación CSS de la versión Desktop a Javascript. Hay que usar javascript puro para la implementación de los componentes de la página, no se puede usar librerías.
-* Se ha de pasar la maquetación CSS de la versión Mobile a React. Se puede hacer uso de framework por encima de React.
-* A continuación se detalla en profundidad los requisitos de la versión mobile y de la desktop.
+* Se ha de pasar la maquetación CSS de la versión que elijas (Mobile / Desktop) a Javascript. Hay que usar javascript puro para la implementación de los componentes de la página, no se puede usar librerías.
+* Se ha de pasar la maquetación CSS de la versión que elijas (Mobile / Desktop) a React. Se puede hacer uso de framework por encima de React.
+* A continuación se detalla en profundidad los requisitos de la aplicación web en React y el de la aplicación web en Javascript puro.
 
-## Javascript - versión Desktop:
+## Javascript:
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Estructuración del código: separación de  HTML y Javascript, y dentro de Javascript, organizar la lógica JS en diferentes ficheros/módulos (uno principal y tantos parciales como funcionalidades / componentes tengáis)
 * Javascript: Arrow functions, functions expression, timers, tratamiento de arrays con sus métodos propios, desustruración de arrays y objetos, uso de objetos, tratamiento de errores, ..                                          
@@ -61,7 +61,7 @@ Lo ideal para superar el proyecto con buena nota, sería cubrir los requisitos m
      * Lazy Loading Images (API Intersection Observer)
      * Slider
 
-## React - versión Mobile:
+## React:
 * Código legible, reusable, bien estructurado, eficiente y con una adecuada documentación interna del código.
 * Estructuración del código: cada componente en un fichero diferente.
 * Uso de props/friends para hacer más reusable posible los componentes.
