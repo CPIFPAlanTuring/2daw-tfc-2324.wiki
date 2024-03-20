@@ -28,7 +28,7 @@ Se valorará positivamente la claridad, estructuración, eficiencia y comentario
 # Anteproyecto
 El proyecto se iniciará con la entrega de un anteproyecto que el alumnado deberá presentar obligatoriamente antes del día y hora indicado por el equipo docente. En él se especificará, en términos generales, el nombre de los autores del proyecto, el título, los objetivos, temática, tecnología utilizada tanto en el _backend_ como en el _frontend_, etc., teniendo en cuenta los puntos **a**, **c**, **c.ii**, **c.iii**, **c.iv**, **c.v**, **c.vi** y **c.vii** indicados en el punto anterior.
 
-**Se debe elaborar el Anteproyecto en **Notion** y añadir un enlace en el README.MD del repositorio de GitHub**. 
+Se debe elaborar el Anteproyecto en **Notion** y añadir un enlace en el README.MD del repositorio de GitHub. 
 
 El profesorado valorará la adecuación de la propuesta dando el visto bueno o solicitando al alumnado correcciones y/o mejoras que deberán entregarse en el plazo indicado. El proyecto **no deberá comenzarse** hasta obtener el visto bueno del equipo docente al anteproyecto presentado.
 
