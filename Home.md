@@ -4,9 +4,9 @@ Se deberá desarrollar y desplegar una aplicación web donde se demuestren todos
 
 Además, se deberán tener en cuenta los siguientes aspectos:
 
-* El proyecto de Desarrollo de Aplicaciones Web se desarrollará **preferentemente** en parejas. En el caso de que el alumno quisiera realizar el proyecto de manera individual, deberá comunicar al tutor de grupo de manera formal (correo corporativo, iPasen ...), justificando convenientemente su propuesta, para que el equipo educativo valore su idoneidad.
-* Cada pareja tendrá que trabajar conjuntamente en el proyecto y mantener un detallado diario de las tareas realizadas por cada uno. Igualmente, aquellos que realicen el trabajo de forma individual, también tendrán que detallar las tareas que conllevan a la realización del proyecto.
-* Se creará en un repositorio privado de Github dando permiso al profesorado para que pueda tener acceso en todo momento al desarrollo de los proyectos que deberá contener:
+**a**.  El proyecto de Desarrollo de Aplicaciones Web se desarrollará **preferentemente** en parejas. En el caso de que el alumno quisiera realizar el proyecto de manera individual, deberá comunicar al tutor de grupo de manera formal (correo corporativo, iPasen ...), justificando convenientemente su propuesta, para que el equipo educativo valore su idoneidad.<br/>
+**b**. Cada pareja tendrá que trabajar conjuntamente en el proyecto y mantener un detallado diario de las tareas realizadas por cada uno. Igualmente, aquellos que realicen el trabajo de forma individual, también tendrán que detallar las tareas que conllevan a la realización del proyecto.<br/>
+**c**. Se creará en un repositorio privado de Github dando permiso al profesorado para que pueda tener acceso en todo momento al desarrollo de los proyectos que deberá contener:
   1. Código fuente de la aplicación actualizado semanalmente.
   2. Título del proyecto.
   3. Nombre de los autores del proyecto.
