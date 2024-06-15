@@ -39,3 +39,20 @@ El equipo docente indicará fecha y hora de realización del _checkpoint_, momen
   * URL a un vídeo explicativo, de **no más de 5 minutos**, donde se comente qué características de la aplicación se han desarrollado hasta la fecha, y qué queda por completar. El vídeo podrá estar subido subido a cualquier plataforma de difusión de contenidos como Youtube, Vimeo, etc.
 
 El profesorado revisará los progresos realizados y podrá abrir incidencias en el repositorio que deberán ser completadas por los alumnos antes de continuar con su proyecto.
+
+# Exposición
+La duración de cada exposición será de 15 minutos (10 de exposición y 5 de preguntas) para los grupos de dos personas. El alumnado que haya decidido realizar el proyecto sólo tendrá 5 minutos menos de exposición. Se dejará un margen de 5 minutos adicionales entre exposiciones. El alumnado deberá llegar con tiempo suficiente a su presentación. La exposición del proyecto es **obligatoria**. Si, por causas justificadas, algún alumno/a no llega la hora indicada en el calendario de exposiciones, deberá notificarlo al profesorado y esperar a que se le indique un nuevo día y hora para realizar la exposición.
+
+Se plantea a continuación una guía de ítems que deberían comentarse durante la exposición, teniendo en cuenta que el alumnado **deberá ajustarse siempre al tiempo asignado**.
+
+* Presentación
+* Nombre del proyecto
+* Objetivos del proyecto
+* Tecnologías utilizadas
+* Justificación de las tecnologías (en caso de que no sean las propuestas por el profesorado)
+* Reparto de tareas (si es un grupo)
+* Breve demostración de uso
+* Dificultades encontradas
+* Posibles mejoras
+* Conclusión
+* Despedida
